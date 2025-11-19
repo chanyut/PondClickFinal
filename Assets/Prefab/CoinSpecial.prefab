@@ -1,6 +1,6 @@
 %YAML 1.1
 %TAG !u! tag:unity3d.com,2011:
---- !u!1 &9143754013426285660
+--- !u!1 &1483408789766445471
 GameObject:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
@@ -8,27 +8,28 @@ GameObject:
   m_PrefabAsset: {fileID: 0}
   serializedVersion: 6
   m_Component:
-  - component: {fileID: 2338732407685402177}
-  - component: {fileID: 568627899231732019}
-  - component: {fileID: 4729386995825691737}
-  - component: {fileID: -6137165341582464649}
-  - component: {fileID: 2548963502007569399}
-  - component: {fileID: 4175275224859590551}
-  - component: {fileID: -2182785434521425703}
+  - component: {fileID: 857730236925332068}
+  - component: {fileID: 52640161084282395}
+  - component: {fileID: 2821318620481904700}
+  - component: {fileID: 2687394904457495117}
+  - component: {fileID: 4142175987702549218}
+  - component: {fileID: 3123501895062695865}
+  - component: {fileID: -8538842678130101340}
+  - component: {fileID: -8660528455169081570}
   m_Layer: 3
-  m_Name: CoinSpacial
+  m_Name: CoinSpecial
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!224 &2338732407685402177
+--- !u!224 &857730236925332068
 RectTransform:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: -18.782787}
   m_LocalScale: {x: 1, y: 1, z: 1}
@@ -38,24 +39,24 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 1223.4912, y: -46}
-  m_SizeDelta: {x: 102.9822, y: 100}
-  m_Pivot: {x: 0.5, y: 0.5}
---- !u!222 &568627899231732019
+  m_AnchoredPosition: {x: 1116.7493, y: 48.034}
+  m_SizeDelta: {x: 98.5996, y: 100}
+  m_Pivot: {x: 0.5077091, y: 0.4803424}
+--- !u!222 &52640161084282395
 CanvasRenderer:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_CullTransparentMesh: 1
---- !u!114 &4729386995825691737
+--- !u!114 &2821318620481904700
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
@@ -79,13 +80,13 @@ MonoBehaviour:
   m_FillOrigin: 0
   m_UseSpriteMesh: 0
   m_PixelsPerUnitMultiplier: 1
---- !u!58 &-6137165341582464649
+--- !u!58 &2687394904457495117
 CircleCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_Enabled: 1
   serializedVersion: 3
   m_Density: 1
@@ -113,22 +114,39 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.2397461, y: -0.17474365}
-  m_Radius: 49.06665
---- !u!114 &2548963502007569399
+  m_Offset: {x: -0.3652954, y: 2.0999756}
+  m_Radius: 48.560852
+--- !u!114 &4142175987702549218
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 48b41819243a1f548b33709e24e4e8cd, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::CoinSpacial
+  speed: 200
+  lifeTime: 4
+  clickedLifeTime: 0.1
+  soundAwake: {fileID: 8300000, guid: e2673de861a2c3a4787f3081951c73db, type: 3}
+  soundEnd: {fileID: 8300000, guid: c7db206e62cd724408abe9fbdbbd8913, type: 3}
+--- !u!114 &3123501895062695865
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1483408789766445471}
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 4e29b1a8efbd4b44bb3f3716e73f07ff, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
   m_Navigation:
-    m_Mode: 3
+    m_Mode: 0
     m_WrapAround: 0
     m_SelectOnUp: {fileID: 0}
     m_SelectOnDown: {fileID: 0}
@@ -155,13 +173,13 @@ MonoBehaviour:
     m_SelectedTrigger: Selected
     m_DisabledTrigger: Disabled
   m_Interactable: 1
-  m_TargetGraphic: {fileID: 4729386995825691737}
+  m_TargetGraphic: {fileID: 2821318620481904700}
   m_OnClick:
     m_PersistentCalls:
       m_Calls:
-      - m_Target: {fileID: 11500000, guid: 48b41819243a1f548b33709e24e4e8cd, type: 3}
-        m_TargetAssemblyTypeName: CoinX3, Assembly-CSharp
-        m_MethodName: 
+      - m_Target: {fileID: 4142175987702549218}
+        m_TargetAssemblyTypeName: CoinSpacial, Assembly-CSharp
+        m_MethodName: OnClick
         m_Mode: 1
         m_Arguments:
           m_ObjectArgument: {fileID: 0}
@@ -171,13 +189,13 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
---- !u!82 &4175275224859590551
+--- !u!82 &-8538842678130101340
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}
@@ -268,13 +286,13 @@ AudioSource:
     m_PreInfinity: 2
     m_PostInfinity: 2
     m_RotationOrder: 4
---- !u!82 &-2182785434521425703
+--- !u!82 &-8660528455169081570
 AudioSource:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 9143754013426285660}
+  m_GameObject: {fileID: 1483408789766445471}
   m_Enabled: 1
   serializedVersion: 4
   OutputAudioMixerGroup: {fileID: 0}

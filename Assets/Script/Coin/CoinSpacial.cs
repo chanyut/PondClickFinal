@@ -10,6 +10,7 @@ public class CoinSpacial : CoinManager
     protected override void ApplyEffect()
     {
         PondManager.instance.IsSpecialEvent = true;
+        PondManager.instance.UpdateChillUI();
     }
 
     private void UpdateLifeTime()
