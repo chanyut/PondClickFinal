@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine;
 using TMPro;
 using DG.Tweening;
+using NUnit.Framework;
 
 public class PondManager : MonoBehaviour
 {
@@ -61,7 +62,14 @@ public class PondManager : MonoBehaviour
         pondObj.transform.DOBlendableScaleBy(new Vector3(0.10f, 0.05f, 0.10f), 0.10f).OnComplete(PondscaleBack);
         backgroundObj.transform.DOBlendableScaleBy(new Vector3(0.0f, 0.0f, 0.0f), 0.0f).OnComplete(BackgroundScaleBack);
 
-        PopUpText.Create(1 + ChillPerClickUpgrade);
+        if(IsSpecialEvent == true)
+        {
+            PopUpText.Create((1 + ChillPerClickUpgrade) * 2);
+        }
+        else if (IsSpecialEvent == false)
+        {
+            PopUpText.Create(1 + ChillPerClickUpgrade);
+        }
         pondSoundClick.Play();
     }
 
@@ -75,14 +83,14 @@ public class PondManager : MonoBehaviour
         backgroundObj.transform.DOBlendableScaleBy(new Vector3(0.00f, 0.0f, 0.0f), 0.0f);
     }
 
-    public void IncreaseChill()
+    private void IncreaseChill()
     {
         if (IsSpecialEvent == true)
         {
             CurrentChillCount += (1 + ChillPerClickUpgrade) * 2;
             UpdateChillUI();
         }
-        else
+        else if(IsSpecialEvent == false)
         {
             CurrentChillCount += 1 + ChillPerClickUpgrade;
             UpdateChillUI();

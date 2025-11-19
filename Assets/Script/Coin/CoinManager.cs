@@ -8,7 +8,7 @@ public abstract class CoinManager : MonoBehaviour
     [SerializeField] private float speed = 200f;
 
     [Header("Lifetime")]
-    [SerializeField] private float lifeTime = 4f;          
+    [SerializeField] private float lifeTime = 5f;          
     [SerializeField] private float clickedLifeTime = 0.1f; 
 
     [Header("Audio")]
@@ -18,6 +18,7 @@ public abstract class CoinManager : MonoBehaviour
     private AudioSource audioSource;
     private bool isClicked = false;
     private float timer;
+    public float eventTime;
 
     protected virtual void Awake()
     {
@@ -39,6 +40,7 @@ public abstract class CoinManager : MonoBehaviour
     {
         MoveDown();
         UpdateLifeTime();
+        Timerunning();
     }
 
     protected virtual void MoveDown()
@@ -55,7 +57,17 @@ public abstract class CoinManager : MonoBehaviour
             Destroy(gameObject);
         }
     }
+    protected void Timerunning()
+    {
+        eventTime -= Time.deltaTime;
 
+        if (eventTime <= 0f)
+        {
+            eventTime = 0f;
+            PondManager.instance.IsSpecialEvent = false;
+        }
+    }
+    
     
     public void OnClick()
     {

@@ -4,22 +4,14 @@ using UnityEngine;
 
 public class CoinSpacial : CoinManager
 {
-    private float eventTime = 10f;
-
-
+    
     protected override void ApplyEffect()
     {
+        
+        eventTime = 5f;
         PondManager.instance.IsSpecialEvent = true;
+        Timerunning();
         PondManager.instance.UpdateChillUI();
     }
 
-    private void UpdateLifeTime()
-    {
-        eventTime -= Time.deltaTime;
-
-        if (eventTime <= 0f)
-        {
-            PondManager.instance.IsSpecialEvent = false;
-        }
-    }
 }

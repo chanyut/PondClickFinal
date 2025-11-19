@@ -1007,8 +1007,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -1555,10 +1555,10 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   coinPrefabs:
-  - {fileID: 9092062002124893436, guid: 43dbbb6f78e771849a208f177e85c1b9, type: 3}
+  - {fileID: 1483408789766445471, guid: ae5e3535af90c1c48a0350c3fa01c255, type: 3}
   - {fileID: 1483408789766445471, guid: d305155ca1a3f4b4ab3abcc6dbdc3f20, type: 3}
   - {fileID: 9143754013426285660, guid: 55ebbbc7569dd4b4c9654459131fda31, type: 3}
-  - {fileID: 9092062002124893436, guid: 23b48715b7d6eb24cb6265b0eff071b6, type: 3}
+  - {fileID: 9092062002124893436, guid: 43dbbb6f78e771849a208f177e85c1b9, type: 3}
   spawnTime: 20
   minX: 0
   maxX: 600
@@ -2026,8 +2026,8 @@ MonoBehaviour:
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4294967295
-  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
+    rgba: 4278190080
+  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
